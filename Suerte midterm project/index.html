@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iloilo Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Iloilo Healthcare</h1>
+    <p>Community Health Support Program</p>
+</header>
+
+<nav>
+    <a href="#info">Health Information</a>
+    <a href="#programs">Health Programs</a>
+    <a href="#appointment">Appointment</a>
+    <a href="#records">Health Records</a>
+</nav>
+
+<section id="info">
+    <h2>Health Information</h2>
+    <ul>
+        <li>Drink at least 8 glasses of water daily.</li>
+        <li>Exercise regularly to maintain good health.</li>
+        <li>Get vaccinated to prevent diseases.</li>
+        <li>Visit your local health center for regular checkups.</li>
+    </ul>
+</section>
+
+<section id="programs">
+    <h2>Health Program Announcements</h2>
+    <div id="programList"></div>
+</section>
+
+<section id="appointment">
+    <h2>Appointment Scheduling</h2>
+
+    <form id="appointmentForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="date" required>
+        <input type="text" placeholder="Reason for Visit" required>
+        <button type="submit">Book Appointment</button>
+    </form>
+
+    <p id="appointmentMsg"></p>
+</section>
+
+<section id="records">
+    <h2>Community Health Records</h2>
+
+    <form id="recordForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="number" id="age" placeholder="Age" required>
+        <input type="text" id="condition" placeholder="Health Condition">
+        <button type="submit">Save Record</button>
+    </form>
+
+    <ul id="recordList"></ul>
+</section>
+
+<footer>
+    <p>© 2026 Iloilo Healthcare Community System</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
